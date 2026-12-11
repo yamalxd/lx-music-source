@@ -1,9 +1,9 @@
 {
   "hosts": {
     "103.79.184.97": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "timeout",
-      "last_status": "异常"
+      "last_status": "失效"
     },
     "106.55.0.102": {
       "consecutive_failures": 0,
@@ -96,9 +96,9 @@
       "last_status": "异常"
     },
     "api.nki.pw": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     },
     "api.qishui.com": {
       "consecutive_failures": 0,
@@ -131,9 +131,9 @@
       "last_status": "可用"
     },
     "api.xunhuisi.store": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     },
     "api.yaohud.cn": {
       "consecutive_failures": 0,
@@ -151,9 +151,9 @@
       "last_status": "可用"
     },
     "api.yutangxiaowu.cn": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "c.wwwweb.top": {
       "consecutive_failures": 0,
@@ -168,12 +168,12 @@
     "cyapi.top": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "ffapi.cn": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "gc.kxwa.top": {
       "consecutive_failures": 0,
@@ -191,14 +191,14 @@
       "last_status": "可用"
     },
     "mcp.nianxinxz.com": {
+      "consecutive_failures": 2,
+      "last_error": "timeout",
+      "last_status": "失效"
+    },
+    "metings.qjqq.cn": {
       "consecutive_failures": 1,
       "last_error": "timeout",
       "last_status": "异常"
-    },
-    "metings.qjqq.cn": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
     },
     "music-api.gdstudio.xyz": {
       "consecutive_failures": 0,
@@ -231,9 +231,9 @@
       "last_status": "异常"
     },
     "musicserver.haitangw.cc": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "timeout",
-      "last_status": "异常"
+      "last_status": "失效"
     },
     "ncm.kangqiovo.com": {
       "consecutive_failures": 2,
@@ -241,9 +241,9 @@
       "last_status": "失效"
     },
     "oiapi.net": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "timeout",
-      "last_status": "异常"
+      "last_status": "失效"
     },
     "proxy.qishui.vsaa.cn": {
       "consecutive_failures": 2,
@@ -261,9 +261,9 @@
       "last_status": "失效"
     },
     "tang.api.s01s.cn": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "timeout",
-      "last_status": "异常"
+      "last_status": "失效"
     },
     "wyapi.toubiec.cn": {
       "consecutive_failures": 2,
@@ -271,23 +271,23 @@
       "last_status": "失效"
     },
     "yinyue.haitangw.net": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "timeout",
-      "last_status": "异常"
+      "last_status": "失效"
     },
     "yy.zddyr.top": {
       "consecutive_failures": 2,
-      "last_error": "dns_nxdomain",
+      "last_error": "timeout",
       "last_status": "失效"
     },
     "yy1.zddyr.top": {
       "consecutive_failures": 2,
-      "last_error": "dns_nxdomain",
+      "last_error": "timeout",
       "last_status": "失效"
     },
     "zddyr.top": {
       "consecutive_failures": 2,
-      "last_error": "dns_nxdomain",
+      "last_error": "timeout",
       "last_status": "失效"
     },
     "zrcdy.dpdns.org": {
@@ -305,7 +305,7 @@
     "helloworld": "可用",
     "huanyin": "可用",
     "huibq": "失效",
-    "hyw": "异常",
+    "hyw": "失效",
     "jiexiang": "可用",
     "juhe": "异常",
     "qdy": "可用",
@@ -314,5 +314,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-10 14:40"
+  "updated_at": "2026-12-11 16:24"
 }
